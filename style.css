@@ -1,0 +1,214 @@
+/* ==== FONTES E BASE ==== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+  overflow-x: hidden;
+  background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+  background-size: 300% 300%;
+  animation: bgMove 25s ease infinite;
+}
+
+/* ==== ANIMAÇÃO DE FUNDO ==== */
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ==== HEADER ==== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 10%;
+  backdrop-filter: blur(8px);
+  background: rgba(0, 0, 0, 0.15);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #a6ffb8;
+}
+
+/* ==== HERO ==== */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 0 10%;
+  gap: 40px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  animation: fadeInUp 1.5s ease forwards;
+  margin-bottom: 40px ;
+}
+
+.btn {
+  margin-top: 30px;
+  background-color: #16a34a;
+  border: none;
+  color: #fff;
+  padding: 10px 28px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: fadeInUp 2s ease forwards;
+}
+
+.btn:hover {
+  background-color: #22c55e;
+  transform: scale(1.05);
+}
+
+/* ==== SEÇÕES ==== */
+section {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+}
+
+section p {
+  font-size: 1.1rem;
+  color: #e5e5e5;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ==== FUNCIONALIDADES ==== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #a6ffb8;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #f0f0f0;
+}
+
+/* ==== ANIMAÇÕES ==== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==== RODAPÉ ==== */
+footer {
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  padding: 25px 10%;
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+}
+
+footer .social {
+  margin-top: 10px;
+}
+
+footer .social a img {
+  width: 28px;
+  height: 28px;
+  margin: 0 8px;
+  filter: invert(100%);
+  transition: transform 0.3s ease;
+}
+
+footer .social a img:hover {
+  transform: scale(1.2);
+}
+
+/* ==== RESPONSIVO ==== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin-left: 10px;
+  }
+}

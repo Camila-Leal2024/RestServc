@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestServic ERP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ====== HEADER ====== -->
+    <header>
+        <div class="logo">RestServic ERP</div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#funcionalidades">Funcionalidades</a>
+            <a href="#importancia">Importância</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- ====== HERO ====== -->
+    <section id="inicio" class="hero">
+        <div class="hero-text">
+            <h1>Gestão inteligente para restaurantes</h1>
+            <p>O RestServic ERP facilita o controle de estoque, pedidos e finanças — tudo em um só sistema.</p>
+            <a href="#sobre" class="btn">Saiba mais</a>
+        </div>
+    </section>
+
+    <!-- ====== SOBRE ====== -->
+    <section id="sobre" class="sobre">
+        <h2>Sobre o projeto</h2>
+        <p>O RestServic ERP foi desenvolvido para simplificar a administração em restaurantes, oferecendo controle unificado de estoque, pedidos e finanças. Criado inicialmente como aplicativo mobile, agora ganha sua versão web para tornar a gestão ainda mais prática e acessível.</p>
+    </section>
+
+    <!-- ====== FUNCIONALIDADES ====== -->
+    <section id="funcionalidades" class="funcionalidades">
+        <h2>Funcionalidades principais</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Controle de estoque</h3>
+                <p>Acompanhe entradas, saídas e níveis de produtos em tempo real.</p>
+            </div>
+            <div class="card">
+                <h3>Gestão financeira</h3>
+                <p>Monitore receitas, despesas e fluxo de caixa de forma simples e eficiente.</p>
+            </div>
+            <div class="card">
+                <h3>Pedidos integrados</h3>
+                <p>Gerencie pedidos e entregas de maneira automatizada, sem erros manuais.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== IMPORTÂNCIA ====== -->
+    <section id="importancia" class="importancia">
+        <h2>A importância de um ERP</h2>
+        <p>Um sistema ERP centraliza informações e processos em um único ambiente, garantindo mais agilidade, redução de custos e melhor tomada de decisão. Para o setor de alimentação, isso significa menos desperdício e mais eficiência operacional.</p>
+    </section>
+
+    <!-- ====== RODAPÉ ====== -->
+    <footer id="contato">
+        <p>Desenvolvido por <strong>Camila Leal</strong> | Projeto técnico Eniac</p>
+        <div class="social">
+            <a href="mailto:153342024@eniac.edu.br" target="_blank">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg">
+            </a>
+            <a href="https://www.linkedin.com/in/camila-l-5aa55930b" target="_blank">
+                <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+            </a>
+        </div>
+    </footer>
+
+    <!-- ====== SCRIPT ====== -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const cards = document.querySelectorAll(".card");
+        
+          const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+              }
+            });
+          }, { threshold: 0.2 });
+        
+          cards.forEach(card => observer.observe(card));
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
